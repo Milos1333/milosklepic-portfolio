@@ -1,122 +1,105 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import landingPage from "./assets/landingPage.jpg";
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+      <header className="navbar">
+        <div className="logo">
+          <h2>Miloš Klepić</h2>
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
 
-      <div className="ticks"></div>
+        <nav>
+          <a href="#">Početna</a>
+          <a href="#">O meni</a>
+          <a href="#">Projekti</a>
+          <a href="#">Kontakt</a>
+        </nav>
+      </header>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
+      <section
+        className="hero"
+        style={{ backgroundImage: `url(${landingPage})` }}
+      >
+        <div className="overlay"></div>
+
+        <div className="hero-content">
+          <div className="left">
+            <span className="tag">HEY, I'M A</span>
+
+            <h1>
+              Creative <br />
+              Developer
+            </h1>
+          </div>
+
+          <div className="right">
+            <h2>
+              Kreativnost koja ostavlja
+              <br />
+              utisak.
+            </h2>
+
+            <p>
+              Bavim se grafičkim dizajnom, video montažom i izradom modernih
+              vizuala za društvene mreže, reklame i brendove.
+            </p>
+
+            <div className="buttons">
+              <button className="btn-primary">Pogledaj radove</button>
+              <button className="btn-secondary">Preuzmi CV</button>
+            </div>
+          </div>
         </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
+
+        <div className="services">
+          <div>
+            <span>#01</span>
+            <p>Grafički Dizajn</p>
+          </div>
+
+          <div>
+            <span>#02</span>
+            <p>Video Editing</p>
+          </div>
+
+          <div>
+            <span>#03</span>
+            <p>Web Design</p>
+          </div>
+
+          <div>
+            <span>#04</span>
+            <p>Social Media Design</p>
+          </div>
         </div>
       </section>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+      <section className="stats-section">
+        <div className="stats">
+          <div className="stat-card">
+            <h2>50+</h2>
+            <p>Projekata</p>
+          </div>
+
+          <div className="stat-card">
+            <h2>20+</h2>
+            <p>Klijenata</p>
+          </div>
+
+          <div className="stat-card">
+            <h2>4+</h2>
+            <p>Godine iskustva</p>
+          </div>
+
+          <div className="stat-card">
+            <h2>100%</h2>
+            <p>Zadovoljstvo</p>
+          </div>
+        </div>
+      </section>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
